@@ -1,18 +1,31 @@
-## Getting Started
+# Meu Primeiro Projeto Java ☕🚀
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Este é um projeto simples em Java criado com o objetivo de praticar os fundamentos da linguagem, o uso do Git e a publicação de projetos no GitHub.
 
-## Folder Structure
+O programa exibe a mensagem **"Olá, Mundo!"** no console e faz um cálculo de dois números.
 
-The workspace contains two folders by default, where:
+---
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## 🛠️ Tecnologias utilizadas
+- Java (OpenJDK 17)
+- Git
+- GitHub
+- Visual Studio Code
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+---
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## ▶️ Como executar o projeto
 
-## Dependency Management
+### 1. Clone o repositório
+```bash
+git clone https://github.com/Priscillafm879/MeuPrimeiroProjetoJava.git
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 📂 Estrutura do projeto
+
+MeuPrimeiroProjetoJava
+├─ src/
+│  └─ Main.java
+├─ .gitignore
+└─ README.md
+
+
